@@ -39,13 +39,14 @@ Open `http://localhost:5173` in your browser.
 | `npm run preview` | Preview the production build locally |
 | `npm run check` | Type-check the project with `svelte-check` |
 
+GitHub Actions runs `npm run check` and `npm run build` on every push.
+
 ## Project structure
 
 ```
 src/
-├── lib/Icons/       # SVG icon components for the operator buttons
+├── lib/Icons/       # SVG icon components for the operator buttons (PascalCase names)
 └── routes/          # +layout.svelte and +page.svelte (the calculator)
 docs/                # README screenshot
 static/              # Sound effect, favicon and images
-todolist/            # A separate small SvelteKit to-do app kept in this repository
 ```

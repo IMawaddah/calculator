@@ -1,10 +1,10 @@
 <script lang="ts">
-  import PercentIcon from "$lib/Icons/percenticon.svelte";
-  import Subtractionicon from "$lib/Icons/subtraction icon.svelte";
-  import Divisionicon from "$lib/Icons/division icon.svelte";
-  import Multiplicationicon from "$lib/Icons/multiplication icon.svelte";
-  import Equalityicon from "$lib/Icons/equality icon.svelte";
-  import Additionicon from "$lib/Icons/addition icon.svelte";
+  import PercentIcon from "$lib/Icons/PercentIcon.svelte";
+  import Subtractionicon from "$lib/Icons/SubtractionIcon.svelte";
+  import Divisionicon from "$lib/Icons/DivisionIcon.svelte";
+  import Multiplicationicon from "$lib/Icons/MultiplicationIcon.svelte";
+  import Equalityicon from "$lib/Icons/EqualityIcon.svelte";
+  import Additionicon from "$lib/Icons/AdditionIcon.svelte";
   import { onMount } from "svelte";
   let equation: string = "";
 
